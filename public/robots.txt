@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mediaxentrix-max.github.io/Xentrix-Galeery/sitemap.xml

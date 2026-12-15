@@ -1,0 +1,6 @@
+{
+  "name": "Xentrix Galeery",
+  "description": "Galerie photo évènementielle hors-ligne et sans hébergement pour Xentrix Media — importation, classement par sections, visualisation plein écran et téléchargement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
